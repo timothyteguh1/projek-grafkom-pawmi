@@ -15,7 +15,7 @@ export class RockGroup extends group {
         LIBS.set_I4(this.POSITION_MATRIX);
         LIBS.translateX(this.POSITION_MATRIX, rockData.pos[0]);
         LIBS.translateY(this.POSITION_MATRIX, 1.08); // Y dasar batu
-        LIBS.translateZ(this.POSITION_MATRIX, rockData.pos[2]);
+        // LIBS.translateZ(this.POSITION_MATRIX, rockData.pos[2]);
         LIBS.rotateY(this.POSITION_MATRIX, 120);
     }
 
